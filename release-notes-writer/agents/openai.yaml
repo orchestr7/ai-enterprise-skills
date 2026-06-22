@@ -1,0 +1,4 @@
+interface:
+  display_name: "Release Notes Writer"
+  short_description: "Draft release notes from git anchors"
+  default_prompt: "Use $release-notes-writer to draft release notes from a date, commit, branch, or feature in this repository."
